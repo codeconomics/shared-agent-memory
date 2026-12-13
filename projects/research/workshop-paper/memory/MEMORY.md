@@ -1,0 +1,1 @@
+- [Plots use the shared style file](plots-style.md) — do not restyle figures by hand
