@@ -2,7 +2,7 @@
 
 One private store of plain Markdown that all your AI agents read and write, from every device. This repo is a small working example with two made-up projects, to copy and make your own.
 
-It goes with the post "How I Gave Claude, ChatGPT, and Muse One Shared Memory Across All My Devices".
+It goes with the post "I Built a Shared Brain for All My AI Agents".
 
 ## What is here
 
